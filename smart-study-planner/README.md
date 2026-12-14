@@ -34,5 +34,4 @@ If Expo Go reports an SDK mismatch, align the project's Expo SDK with the SDK su
 - Study start times use 24-hour HH:MM.
 - Duration must be 5–720 minutes.
 
-## Important
-The project is a working implementation of the scope in the TP02 proposal. Run the application and test each feature on your iPhone before reporting results in the paper. Do not claim tests passed until you have verified them.
+
