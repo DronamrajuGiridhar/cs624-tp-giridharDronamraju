@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Smart Study Planner",
+    "slug": "smart-study-planner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smartstudyplanner.app"
+    },
+    "android": {
+      "package": "com.smartstudyplanner.app"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
